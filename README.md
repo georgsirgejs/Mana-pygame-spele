@@ -1,7 +1,7 @@
 # Monētu Vācējs v0.2
 
 ## Autors
-10. klases skolēns / Spēļu izstrādātājs
+10. klases skolēns, Kārlis Ziediņš
 
 ## Plānotie uzlabojumi
 - Pievienot labāko rezultātu saglabāšanu teksta failā.
@@ -9,7 +9,7 @@
 - Izveidot grūtības līmeņu izvēlni pirms spēles sākuma.
 
 ## Licence
-Šis projekts ir paredzēts izglītības un mācību nolūkiem (Open Source / MIT licence).
+Projekts ir veidots skolas programmēšanas stundas ietvaros un tiek lietota tikai MIT license, kas ir open source (jebkurš var to rediģēt un izmantot savos ietvaros)
 
 ## Kā palaist?
 1. Pārliecinieties, ka datorā ir instalēta Python programmošanas valoda.
@@ -20,4 +20,4 @@
    python monetu_vacejs.py
 
 ## MI izmantošana
-Šīs spēles papildinājumi un koda struktūra tika izstrādāta, sadarbojoties ar mākslīgā intelekta rīku, lai pievienotu laika atskaiti, šķēršļus un dinamiskas grūtības palielināšanās loģiku.
+Spēles koda uzlabošanai tika izmantots MI, lai izveidotu to kvalitatīvāk un ātrāk. MI arī palīdzēja ar README sadaļu (bisķīt).
